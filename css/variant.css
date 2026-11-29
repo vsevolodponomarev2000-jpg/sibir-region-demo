@@ -179,3 +179,7 @@ a.vs-i:hover{background:var(--ice0)}
 .rev-shot:focus-visible{outline:3px solid var(--ice2);outline-offset:3px}
 @media (max-width:900px){.rev-shots{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.rev-shots{gap:10px}.rev-shot{border-radius:14px}.rev-shot-l{left:10px;bottom:9px;font-size:12px}}
+
+/* подвал: график работы под телефонами */
+.foot-h-hours{margin:22px 0 8px}
+.foot-hours{margin:0;font-size:14px;line-height:1.55;color:#cfdced}

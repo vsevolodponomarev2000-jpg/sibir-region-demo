@@ -50,11 +50,11 @@ window.SR_CONFIG = {
     "montazhnik-vysotnik":   { name: "Анастасия Юрьевна",       maxPhone: "+7 900 922-00-66", max: "", telegram: "https://t.me/KadroviK26" },
     "promyshlennyy-alpinist":{ name: "Анастасия Юрьевна",       maxPhone: "+7 900 922-00-66", max: "", telegram: "https://t.me/KadroviK26" },
     "izolirovshchik":        { name: "Анастасия Юрьевна",       maxPhone: "+7 900 922-00-66", max: "", telegram: "https://t.me/KadroviK26" },
-    // Производство (номер MAX Виктории Олеговны уточняется — в списке он записан с ошибкой)
-    "slesar":                { name: "Виктория Олеговна",       maxPhone: "", max: "", telegram: "https://t.me/rosgospro" },
-    "transportirovshchik":   { name: "Виктория Олеговна",       maxPhone: "", max: "", telegram: "https://t.me/rosgospro" },
+    // Производство (Виктория Олеговна — MAX по ссылке на профиль, номер в списке был с ошибкой)
+    "slesar":                { name: "Виктория Олеговна",       maxPhone: "", max: "https://max.ru/u/f9LHodD0cOIikjrwBcvVgjfU6TC__M3oMGuTY3krYiOVAmzCODsz_2rcX1U", telegram: "https://t.me/rosgospro" },
+    "transportirovshchik":   { name: "Виктория Олеговна",       maxPhone: "", max: "https://max.ru/u/f9LHodD0cOIikjrwBcvVgjfU6TC__M3oMGuTY3krYiOVAmzCODsz_2rcX1U", telegram: "https://t.me/rosgospro" },
     "svarshchik":            { name: "Дарья Сергеевна",         maxPhone: "+7 923 438-31-41", max: "", telegram: "https://t.me/Kadrovik2026" },
-    "operator-pogruzchika":  { name: "Виктория Олеговна",       maxPhone: "", max: "", telegram: "https://t.me/rosgospro" },
+    "operator-pogruzchika":  { name: "Виктория Олеговна",       maxPhone: "", max: "https://max.ru/u/f9LHodD0cOIikjrwBcvVgjfU6TC__M3oMGuTY3krYiOVAmzCODsz_2rcX1U", telegram: "https://t.me/rosgospro" },
   },
 
   // Тексты политики и согласия проверены юристом → true: со страниц уберётся плашка «Черновик для согласования».
